@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+*{box-sizing:border-box}
+body{margin:0;background:#080d1b;color:#f4f7ff;font-family:Inter,Arial,sans-serif}
+#app{max-width:600px;margin:auto;min-height:100vh;padding-bottom:95px}
+.topbar{height:76px;padding:12px 20px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #18233b}
+.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#087cff,#713cff);display:grid;place-items:center;font-weight:900;font-size:21px}
+.logo span{color:#a9eaff}
+.topbar h2{font-size:15px;letter-spacing:1px;margin:0}
+.topbar small{font-size:8px;color:#8291ad;letter-spacing:1.5px}
+.status{margin-left:auto;color:#47e8b0;font-size:9px;font-weight:800}
+.status i,.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#36e5a4;margin-right:5px}
+main{padding:24px 20px}
+.hero{text-align:center;padding:23px 0 30px}
+.orb{margin:auto auto 17px;width:76px;height:76px;border-radius:25px;background:linear-gradient(135deg,#087cff,#623cff);display:grid;place-items:center;font-size:45px;box-shadow:0 0 45px #087cff55}
+.eyebrow{font-size:9px;color:#36a1ff;font-weight:800;letter-spacing:2px}
+h1{font-size:35px;line-height:1.2;margin:12px 0}
+h1 span{color:#389cff}
+.sub{color:#8998b4;font-size:12px;line-height:1.7;max-width:280px;margin:auto}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.action{height:150px;border:1px solid #263c61;border-radius:20px;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#101a30}
+.send{background:linear-gradient(145deg,#126ee7,#1541a0);border-color:#368eff}
+.receive{background:linear-gradient(145deg,#202a50,#111a31)}
+.action-icon{font-size:30px;width:48px;height:48px;border-radius:15px;background:#ffffff20;display:grid;place-items:center}
+.action strong{font-size:15px;letter-spacing:2px}
+.action small{font-size:10px;color:#c0d1ed}
+.connection{margin-top:22px;background:#101a2e;border:1px solid #1e304e;border-radius:16px;padding:16px;display:flex;align-items:center;gap:12px}
+.connection-icon{width:42px;height:42px;background:#142e51;border-radius:13px;display:grid;place-items:center;color:#49aaff;font-size:25px}
+.connection strong{font-size:12px}
+.connection p{font-size:10px;color:#8494b0;margin:5px 0 0}
+.connection .dot{margin-left:auto}
+.section-title{font-size:10px;letter-spacing:2px;color:#8190ab;margin-top:30px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.quick-item{text-align:center;background:#101a2e;border:1px solid #1d2b45;border-radius:15px;padding:15px 3px}
+.quick-item span{font-size:24px;color:#48a7ff}
+.quick-item p{font-size:10px;color:#a8b6ce;margin:8px 0 0}
+.history{margin-top:30px;background:#101a2e;border-radius:16px;padding:18px}
+.history h3{font-size:13px;margin:0 0 12px}
+.history p{font-size:11px;color:#8494b0;text-align:center;padding:15px 0}
+.bottom-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:600px;height:72px;background:#0d1527;border-top:1px solid #1c2a43;display:flex;justify-content:space-around;align-items:center}
+.bottom-nav div{font-size:21px;text-align:center;color:#74839e}
+.bottom-nav small{display:block;font-size:9px;margin-top:4px}
+.bottom-nav .active{color:#42a2ff}
+.notice{position:fixed;bottom:85px;left:5%;width:90%;max-width:550px;background:#14294a;border:1px solid #398fff;padding:17px;border-radius:14px;font-size:12px;text-align:center}
+button{cursor:pointer}
